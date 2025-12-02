@@ -2,5 +2,3 @@ welcome to java
 following courses are offered
  -Deveops
  -AWS
-
- contact: 9022512023
